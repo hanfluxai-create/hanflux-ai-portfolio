@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#05060a" />
+    <meta name="description" content="The Hanflux Experience Center: a flight through a 3D world of voice agents, automation and AI systems. Best on a laptop." />
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+    <title>The Experience Center | Hanflux</title>
+    <link rel="canonical" href="https://hanflux.ai/experience" />
+    <style>
+      /* Way back to the main site. Static on purpose: it works while the 3D world is still loading. */
+      .to-main { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 2147483000; padding: 9px 16px; border-radius: 999px; background: rgba(255,255,255,.12); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); color: #fff; font: 500 13px/1.2 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; text-decoration: none; white-space: nowrap; }
+      .to-main:hover { background: rgba(255,255,255,.22); }
+      .to-main:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+      @media (max-width: 760px) { .to-main { top: 56px; } }
+    </style>
+  </head>
+  <body>
+    <a class="to-main" href="/">Back to main site</a>
+    <div id="root"></div>
+    <noscript>
+      This experience requires JavaScript and WebGL.
+      <a href="/privacy">Privacy Policy</a> <a href="/terms">Terms of Service</a> <a href="/policies">All policies</a>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,21 +1,258 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#05060a" />
-    <meta name="description" content="Hanflux AI — the ultimate workflow automation & AI voice-agent ecosystem." />
-    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
-    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
-    <title>Hanflux AI — autonomous workflow & voice agents</title>
+    <!-- @head -->
+    <title>Hanflux | AI voice and chat agents for your front desk</title>
+    <meta name="description" content="Hanflux is an AI front desk built from your own website. It answers calls, chats and WhatsApp day and night, and books people into your calendar." />
+    <link rel="canonical" href="https://hanflux.ai/" />
+    <meta property="og:url" content="https://hanflux.ai/" />
+    <meta property="og:title" content="Your phone, answered. | Hanflux" />
+    <meta property="og:description" content="An AI front desk built from your own website. Paste your address and talk to it." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Hanflux",
+        "legalName": "Hanflux AI Private Limited",
+        "url": "https://hanflux.ai/",
+        "logo": "https://hanflux.ai/img/apple-touch-icon.png",
+        "email": "hanfluxai@gmail.com",
+        "telephone": "+91 92346 80000",
+        "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" }
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
-    <noscript>
-      This experience requires JavaScript and WebGL.
-      <a href="/privacy">Privacy Policy</a> <a href="/terms">Terms of Service</a> <a href="/policies">All policies</a>
-    </noscript>
-    <script type="module" src="/src/main.tsx"></script>
+    <!-- @header -->
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-h">
+        <div class="hero-line" data-orb><div class="orb-css" aria-hidden="true"></div></div>
+        <div class="wrap">
+          <div class="hero-stage" data-stage>
+            <div class="hero-copy">
+              <h1 id="hero-h">Your phone, answered.</h1>
+              <p class="lead">Hanflux is an AI front desk built from your own website. It takes calls, chats and WhatsApp messages day and night, and books people into your calendar.</p>
+            </div>
+            <div class="hero-call" data-caption hidden></div>
+          </div>
+          <form class="ask" action="/voice" method="get">
+            <label class="sr" for="site">Your website address</label>
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" /><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5M12 2.5C9.4 5.3 8.1 8.5 8.1 12s1.3 6.7 3.9 9.5" /></svg>
+            <input id="site" name="site" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="url" placeholder="yourbusiness.com" required />
+            <button class="btn" type="submit">Build my agent</button>
+          </form>
+          <p class="hero-try">
+            <button type="button" class="play" data-call><span class="play-i" aria-hidden="true"></span><span data-call-label>Hear a sample call</span></button>
+            <span class="note">Scripted sample. Both voices are AI.</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="wrap sec" id="voice" aria-labelledby="voice-h">
+        <div class="sec-top">
+          <h2 id="voice-h">It picks up.<br />Then it does the rest.</h2>
+          <p class="lead">Hanflux Voice handles the whole call, from the first hello to the note on your desk in the morning.</p>
+        </div>
+        <div class="bento">
+          <article class="tile t-know">
+            <div class="tile-txt">
+              <h3>It has read your website</h3>
+              <p>Your services, hours and common questions become its training, so callers get your answers.</p>
+            </div>
+            <div class="know" aria-hidden="true">
+              <div class="page">
+                <div class="page-bar"><i></i><i></i><i></i><span>cedarstreetdental.com</span></div>
+                <b>Opening hours</b>
+                <p>Monday to Friday, 8 to 6</p>
+                <p><mark>Saturday, 9 to 1</mark></p>
+                <p>Closed Sunday</p>
+              </div>
+              <div class="talk">
+                <p class="bub me">Do you open on Saturdays?</p>
+                <p class="bub">We do, <mark>from 9 to 1</mark>. Shall I find you a time?</p>
+              </div>
+            </div>
+          </article>
+          <article class="tile t-cal">
+            <div class="tile-txt">
+              <h3>It books into your live calendar</h3>
+              <p>It only offers times that are really free.</p>
+            </div>
+            <div class="week" data-seen aria-hidden="true">
+              <span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span>
+              <i style="--c:1;--r:2;--h:2"></i><i style="--c:1;--r:5;--h:3"></i>
+              <i style="--c:2;--r:2;--h:3"></i><i style="--c:2;--r:5;--h:2"></i><i style="--c:2;--r:7;--h:2"></i>
+              <i style="--c:3;--r:2;--h:2"></i><i style="--c:3;--r:4;--h:2"></i>
+              <i style="--c:4;--r:3;--h:2"></i><i style="--c:4;--r:6;--h:2"></i>
+              <b style="--c:3;--r:6;--h:2">4:30<small>New patient</small></b>
+            </div>
+          </article>
+          <article class="tile t-conf">
+            <div class="tile-txt">
+              <h3>It confirms and reminds</h3>
+              <p>Email confirmations on every plan. Texts and reminders from Plus up.</p>
+            </div>
+            <div class="sms" aria-hidden="true">
+              <p class="bub">You're booked at Cedar Street Dental, Thursday at 4:30 PM.</p>
+              <time>Tuesday 9:05 PM</time>
+              <p class="bub">See you tomorrow at 4:30 at Cedar Street Dental.</p>
+              <time>Wednesday 10:00 AM</time>
+            </div>
+          </article>
+          <article class="tile t-log">
+            <div class="tile-txt">
+              <h3>You wake up to a sorted list</h3>
+              <p>Every call comes with a summary and a transcript. The ones that need you are marked.</p>
+            </div>
+            <ul class="log" aria-label="Sample overnight calls">
+              <li><time>7:42 PM</time><span>Asked about whitening prices</span><em>Answered</em></li>
+              <li><time>9:04 PM</time><span>Chipped tooth, wants to be seen soon</span><em class="ok">Booked, Thu 4:30</em></li>
+              <li><time>11:20 PM</time><span>Question about an old invoice</span><em class="todo">Call back</em></li>
+            </ul>
+          </article>
+          <article class="tile t-ctl">
+            <div class="orb-css orb-s" data-ctl-orb aria-hidden="true"></div>
+            <div class="tile-txt">
+              <h3>You stay in charge</h3>
+              <p data-ctl-text aria-live="polite">It can pass a caller to a person, and one switch turns it off.</p>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Sample agent" class="switch" data-ctl><i></i></button>
+          </article>
+        </div>
+        <p class="note">Cedar Street Dental and its calls are made up for this page.</p>
+      </section>
+
+      <section class="chat-sec" id="chat" aria-labelledby="chat-h">
+        <div class="wrap chat-grid">
+          <div class="chat-copy">
+            <h2 id="chat-h">Some people would rather type.</h2>
+            <p class="lead">The same agent runs in your website chat and on WhatsApp. It answers from your own pages, offers real times, and hands over to you when it should.</p>
+            <p><a class="more" href="/voice?mode=chat">Try chat with your website</a></p>
+          </div>
+          <div class="chat" data-chat>
+            <div class="chat-top"><div class="orb-css orb-xs" aria-hidden="true"></div><div><b>Cedar Street Dental</b><small>Sample chat. Tap a question.</small></div></div>
+            <div class="chat-log" data-chat-log aria-live="polite"><p class="bub">Hi, thanks for stopping by. What can I help with?</p><p class="bub me">Do you take emergencies?</p><p class="bub">We keep a couple of slots free every day for them. What else can I help with?</p></div>
+            <div class="chat-chips" data-chat-chips></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap sec" id="how" aria-labelledby="how-h">
+        <div class="sec-top">
+          <h2 id="how-h">From your website to your front desk.</h2>
+        </div>
+        <ol class="steps">
+          <li><b>15 seconds</b><h3>Paste your address</h3><p>Hanflux reads your pages and writes its own briefing. No signup.</p></li>
+          <li><b>3 minutes</b><h3>Talk to it</h3><p>Call it from your browser and ask what your customers ask.</p></li>
+          <li><b>72 hours</b><h3>Go live</h3><p>Our target for answering on the phone number, website and WhatsApp you already use.</p></li>
+          <li><b>Every day after</b><h3>We keep it running</h3><p>We monitor it, fix it and improve it. You get the bookings and the reports.</p></li>
+        </ol>
+      </section>
+
+      <section class="films" id="films" aria-labelledby="films-h">
+        <div class="wrap films-grid">
+          <div class="films-copy">
+            <h2 id="films-h">Hands full.</h2>
+            <p class="lead">Monday, 8:31 AM. A mechanic is under a car, the phone is ringing, and someone wants a price for brake pads.</p>
+            <p>A 40-second film about the calls you can't get to. Sound on.</p>
+          </div>
+          <!-- To add a film: copy this <button>, change data-video and the poster, and it plays the same way. -->
+          <button type="button" class="film" data-video="/media/hands-full.mp4" aria-label="Play the film Hands Full, 40 seconds">
+            <img src="/img/hands-full.webp" width="720" height="1280" alt="Title card from the film: Monday, 8:31 AM, with a wrench" loading="lazy" />
+            <span class="film-play" aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="wrap sec" id="pricing" aria-labelledby="price-h">
+        <div class="sec-top">
+          <h2 id="price-h">Three plans.<br />Each one does more.</h2>
+          <p class="lead">Talk time is $0.15 to $0.25 a minute on every plan. Any setup fee is agreed with you before we start.</p>
+        </div>
+        <div class="plans">
+          <article>
+            <h3>Base</h3>
+            <p class="amt">$300 <small>a month</small></p>
+            <p class="what">It answers.</p>
+            <ul><li>AI receptionist trained on your website</li><li>Live calendar booking</li><li>Email confirmations</li><li>Dashboard with summaries and transcripts</li><li>Master call log and call-back list</li></ul>
+          </article>
+          <article>
+            <h3>Plus</h3>
+            <p class="amt">$498 <small>a month</small></p>
+            <p class="what">It follows up.</p>
+            <ul><li>Everything in Base</li><li>Text confirmations</li><li>Email and text reminders</li><li>Weekly AI review of every call</li><li>Advice on what to improve</li></ul>
+          </article>
+          <article>
+            <h3>Pro</h3>
+            <p class="amt">$1,000 <small>a month</small></p>
+            <p class="what">It brings them back.</p>
+            <ul><li>Everything in Plus</li><li>Recognizes returning callers</li><li>Outbound call campaigns</li><li>Reminder calls</li><li>Follow-up by call, email and text</li></ul>
+          </article>
+        </div>
+        <p class="plans-cta"><a class="btn" href="/contact" data-book>Book a setup call</a><a class="more" href="/voice">Try it free first</a></p>
+      </section>
+
+      <section class="fac" id="factory" aria-labelledby="fac-h">
+        <div class="wrap fac-top">
+          <div>
+            <h2 id="fac-h">Need the website first?</h2>
+            <p class="lead">Pick from 34 working designs in the Design Factory. We rebuild yours with your name, photos and words, and it goes live within 48 hours of payment.</p>
+          </div>
+          <div class="fac-offer">
+            <p class="amt"><span data-price>$1,110</span> <s data-price-was></s></p>
+            <p>One flat price, hosting included.<span data-offer-ends></span></p>
+            <a class="btn" href="/factory/">See the designs</a>
+          </div>
+        </div>
+        <div class="reel" aria-hidden="true">
+          <div class="reel-row">
+            <img src="/img/f-estate.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-comic.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-gold.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-bento.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-horologe.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-swiss.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-silk.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-blueprint.webp" alt="" width="560" height="350" loading="lazy" />
+            <img src="/img/f-deco.webp" alt="" width="560" height="350" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap sec more-sec" aria-label="More from Hanflux">
+        <a class="xp" href="/experience">
+          <img src="/img/experience.webp" alt="" width="1200" height="960" loading="lazy" />
+          <span class="xp-txt">
+            <strong>The Experience Center</strong>
+            <span>Part showroom, part fever dream. Fly through everything we build in 3D. Best on a laptop.</span>
+            <em class="btn btn-w">Enter</em>
+          </span>
+        </a>
+        <div class="also">
+          <a href="/contact"><strong>Custom agents and automation</strong><span>Claude agents, workflow automation and knowledge systems, built around how you already work.</span><em class="more">Tell us the job</em></a>
+          <a href="https://legal.hanflux.ai/"><strong>Hanflux Legal</strong><span>Legal AI for Indian law firms that runs offline, on your own machines.</span><em class="more">Visit Hanflux Legal</em></a>
+        </div>
+      </section>
+
+      <section class="wrap sec faq" aria-labelledby="faq-h">
+        <h2 id="faq-h">Questions people ask us</h2>
+        <div>
+          <details><summary>Do I need a new phone number?</summary><p>No. The agent answers on the number, website and WhatsApp you already use.</p></details>
+          <details><summary>What happens when it can't help?</summary><p>It passes the caller to a person, or takes the details and puts them on your call-back list.</p></details>
+          <details><summary>Which languages does it speak?</summary><p>English today. Tell us which language you need and we'll test it with you before we promise it.</p></details>
+          <details><summary>What will it cost me each month?</summary><p>Your plan plus talk time. On Plus, 500 minutes at $0.20 a minute comes to $598 for the month.</p></details>
+          <details><summary>Who else uses Hanflux?</summary><p>We're a new company and we're signing our first customers now. That's why the demo is open to everyone: try it on your own website and judge it by what it says.</p></details>
+        </div>
+      </section>
+
+      <section class="wrap book" id="book" aria-labelledby="book-h">
+        <h2 id="book-h">Fifteen minutes with the founder.</h2>
+        <p class="lead">Bring your website and your busiest hour. You'll leave knowing what it would take and what it would cost.</p>
+        <div class="slots" data-slots></div>
+        <p><a class="btn" href="https://cal.com/chitraksh-mayank-lhab1f/15min" target="_blank" rel="noopener" data-book>See all times</a></p>
+      </section>
+    </main>
+    <!-- @footer -->
+    <script type="module" src="/site/js/home.ts"></script>
   </body>
 </html>

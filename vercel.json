@@ -50,6 +50,41 @@
       "source": "/factory",
       "destination": "/factory/",
       "permanent": false
+    },
+    {
+      "source": "/experience-center",
+      "destination": "/experience",
+      "permanent": false
+    },
+    {
+      "source": "/investor",
+      "destination": "/investors",
+      "permanent": false
+    },
+    {
+      "source": "/book",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/pricing",
+      "destination": "/#pricing",
+      "permanent": false
+    },
+    {
+      "source": "/chat",
+      "destination": "/voice?mode=chat",
+      "permanent": false
+    },
+    {
+      "source": "/calls",
+      "destination": "/voice",
+      "permanent": false
     }
   ],
   "rewrites": [

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- @head -->
+    <title>Contact | Hanflux</title>
+    <meta name="description" content="Book 15 minutes with the founder of Hanflux, message us on WhatsApp, call, or write. We're in Bengaluru and work with clients everywhere." />
+    <link rel="canonical" href="https://hanflux.ai/contact" />
+    <meta property="og:url" content="https://hanflux.ai/contact" />
+    <meta property="og:title" content="Contact Hanflux" />
+    <meta property="og:description" content="Book 15 minutes, message us on WhatsApp, call, or write." />
+  </head>
+  <body>
+    <!-- @header -->
+    <main id="main">
+      <section class="wrap phead">
+        <h1>Talk to a person.</h1>
+        <p class="lead">You'll get the founder. Pick a time, send a message, or just call.</p>
+      </section>
+      <div class="wrap">
+        <nav class="ways" aria-label="Ways to reach us">
+          <a href="https://wa.me/919234660000" target="_blank" rel="noopener"><span>WhatsApp</span><b>+91 92346 60000</b></a>
+          <a href="tel:+919234680000"><span>Phone</span><b>+91 92346 80000</b></a>
+          <a href="mailto:hanfluxai@gmail.com"><span>Email</span><b>hanfluxai@gmail.com</b></a>
+        </nav>
+      </div>
+      <section class="wrap cbook" aria-labelledby="cbook-h">
+        <h2 id="cbook-h">Book 15 minutes</h2>
+        <p class="lead">Times show in your own time zone.</p>
+        <div class="cal" data-cal>
+          <div class="cal-wait">
+            <p>Loading the calendar. If it doesn't appear, <a href="https://cal.com/chitraksh-mayank-lhab1f/15min" target="_blank" rel="noopener">open it on Cal.com</a>.</p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap cform" id="message" aria-labelledby="cform-h">
+        <div>
+          <h2 id="cform-h">Send a message</h2>
+          <p class="lead">Tell us what your business does and where the calls or chats get lost.</p>
+        </div>
+        <form class="msg" data-msg novalidate>
+          <label>Your name<input name="name" autocomplete="name" required maxlength="120" /></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="160" /></label>
+          <label>Phone or WhatsApp (optional)<input name="phone" type="tel" autocomplete="tel" maxlength="40" /></label>
+          <label>Your website (optional)<input name="website" inputmode="url" autocapitalize="none" spellcheck="false" autocomplete="url" maxlength="200" /></label>
+          <label class="full">What is it about?
+            <select name="topic">
+              <option value="voice">Voice agent</option>
+              <option value="chat">Chat agent</option>
+              <option value="factory">A website from the Factory</option>
+              <option value="custom">Custom agents or automation</option>
+              <option value="investor">Investing in Hanflux</option>
+              <option value="other">Something else</option>
+            </select>
+          </label>
+          <label class="full">Message<textarea name="message" required maxlength="4000"></textarea></label>
+          <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="full"><button class="btn" type="submit">Send message</button></p>
+          <p class="full msg-out" data-msg-out role="status"></p>
+          <p class="full note">We use what you send to reply to you. Details are in our <a href="/privacy">privacy policy</a>.</p>
+        </form>
+      </section>
+    </main>
+    <!-- @footer -->
+    <script type="module" src="/site/js/contact.ts"></script>
+  </body>
+</html>

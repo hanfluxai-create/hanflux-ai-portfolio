@@ -1,24 +1,31 @@
 /* ============================================================================
    Hanflux policy pages: /policies, /privacy, /terms, /acceptable-use, /cookies.
    Plain static pages served from public/, independent of the WebGL app.
-   Same palette and type as the main site (index.css), tuned for long reading.
+   Same palette and type as the main site (site/css/site.css), tuned for long reading.
    ========================================================================== */
+@font-face {
+  font-family: 'Inter';
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+}
+
 :root {
-  --bg: #05060a;
-  --bg-raise: #0b0d16;
-  --ink: #eef0f6;
-  --ink-2: #bcc1d0;
-  --ink-3: #8b91a5;
-  --rule: rgba(238, 240, 246, 0.1);
-  --rule-strong: rgba(238, 240, 246, 0.2);
-  --teal: #27f2c0;
-  --violet: #7c5cff;
-  --display: 'Clash Display', 'Satoshi', system-ui, sans-serif;
-  --body: 'Satoshi', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bg: #ffffff;
+  --bg-raise: #f5f5f7;
+  --ink: #1d1d1f;
+  --ink-2: #424245;
+  --ink-3: #6e6e73;
+  --rule: #e8e8ed;
+  --rule-strong: #d2d2d7;
+  --teal: #0066cc;
+  --violet: #5e5ce6;
+  --display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --body: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --wide: 76rem;
   --measure: 43rem;
   --gutter: clamp(1rem, 4vw, 1.5rem);
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 *,
@@ -58,7 +65,7 @@ body {
 a {
   color: var(--ink);
   text-decoration: underline;
-  text-decoration-color: rgba(39, 242, 192, 0.5);
+  text-decoration-color: rgba(0, 102, 204, 0.4);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
@@ -105,15 +112,18 @@ a:hover {
 }
 
 .mark {
-  font-family: var(--display);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-weight: 600;
-  font-size: 1.1rem;
-  letter-spacing: 0.08em;
+  font-size: 1.0625rem;
+  letter-spacing: -0.02em;
   text-decoration: none;
 }
 
-.mark span {
-  color: var(--teal);
+.mark img {
+  width: auto;
+  height: 28px;
 }
 
 .bar ul {
@@ -142,7 +152,7 @@ a:hover {
   box-shadow: inset 0 -1px 0 var(--teal);
 }
 
-/* ---- masthead: the lattice floor from the main site, held still -------- */
+/* ---- masthead ---------------------------------------------------------- */
 .mast {
   position: relative;
   isolation: isolate;
@@ -156,26 +166,12 @@ a:hover {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(55% 90% at 12% 0%, rgba(124, 92, 255, 0.2), transparent 70%),
-    radial-gradient(35% 70% at 92% 20%, rgba(39, 242, 192, 0.1), transparent 70%);
+    radial-gradient(55% 90% at 12% 0%, rgba(100, 210, 255, 0.28), transparent 70%),
+    radial-gradient(35% 70% at 92% 20%, rgba(191, 90, 242, 0.16), transparent 70%);
 }
 
 .lattice {
-  position: absolute;
-  left: -30%;
-  right: -30%;
-  bottom: 0;
-  z-index: -1;
-  height: 75%;
-  background-image:
-    linear-gradient(to right, rgba(39, 242, 192, 0.34) 1px, transparent 1px),
-    linear-gradient(to top, rgba(124, 92, 255, 0.32) 1px, transparent 1px);
-  background-size: 64px 64px;
-  background-position: center bottom;
-  transform: perspective(520px) rotateX(63deg);
-  transform-origin: 50% 100%;
-  -webkit-mask-image: linear-gradient(to top, #000 5%, transparent 85%);
-  mask-image: linear-gradient(to top, #000 5%, transparent 85%);
+  display: none;
 }
 
 .mast-inner {
@@ -472,9 +468,9 @@ tbody tr:last-child td {
 .note {
   margin: 1.5rem 0;
   padding: 1.1rem 1.25rem;
-  border: 1px solid rgba(124, 92, 255, 0.5);
+  border: 1px solid #c9c8f7;
   border-radius: 12px;
-  background: rgba(124, 92, 255, 0.09);
+  background: #f4f4ff;
 }
 
 .prose .note p {
@@ -490,7 +486,7 @@ tbody tr:last-child td {
   border: 1px solid var(--rule-strong);
   border-radius: 16px;
   background:
-    linear-gradient(160deg, rgba(39, 242, 192, 0.06), transparent 55%),
+    linear-gradient(160deg, rgba(0, 113, 227, 0.06), transparent 55%),
     var(--bg-raise);
 }
 
