@@ -6,10 +6,12 @@ import { ensureCal } from '../../src/act2/cal'
 const { namespace, link, url } = CONTACT.cal
 const [username, eventTypeSlug] = link.split('/')
 const ns = () => { ensureCal(); return window.Cal!.ns[namespace] }
+// Without a theme Cal follows the visitor's device, which puts a black calendar on our white page.
+const look = { layout: 'month_view', useSlotsViewOnSmallScreen: 'true', theme: 'light' }
 
 /** Open Cal's window over the page, on a chosen time if there is one. */
 export function openCal(slot?: string) {
-  const config: Record<string, string> = { layout: 'month_view', useSlotsViewOnSmallScreen: 'true' }
+  const config: Record<string, string> = { ...look }
   if (slot) Object.assign(config, { slot, date: slot.slice(0, 10), month: slot.slice(0, 7) })
   ns()('modal', { calLink: link, config })
 }
@@ -28,7 +30,7 @@ export function bookOn(el: HTMLElement) {
 export function inlineCal(host: HTMLElement, onReady: () => void) {
   const cal = ns()
   cal('on', { action: 'linkReady', callback: onReady })
-  cal('inline', { elementOrSelector: host, calLink: link, config: { layout: 'month_view', useSlotsViewOnSmallScreen: 'true' } })
+  cal('inline', { elementOrSelector: host, calLink: link, config: look })
 }
 
 type Slots = { data?: Record<string, { start: string }[]> }
