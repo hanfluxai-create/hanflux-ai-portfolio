@@ -2,7 +2,6 @@
    Hanflux main site. Same system as hanflux.ai/voice: white ground, system type,
    near-black ink, grey text, blue accent, the orb. No 3D library, no framework.
    ========================================================================== */
-@font-face { font-family: 'Instrument Sans'; font-weight: 400 700; font-stretch: 75% 100%; font-display: swap; src: url('/fonts/instrument-sans.woff2') format('woff2'); }
 :root {
   --ink: #1a1a44;
   --mute: #55557a;
@@ -30,7 +29,7 @@ html { -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
   margin: 0; background: #fff; color: var(--ink); overflow-x: clip;
-  font: 400 17px/1.55 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  font: 400 17px/1.55 -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* same as /voice */
   -webkit-font-smoothing: antialiased;
 }
 h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
@@ -47,18 +46,17 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .skip:focus { top: 12px; }
 .wrap { width: 100%; max-width: 1184px; margin-inline: auto; padding-inline: var(--gut); }
 
-h1, h2, h3, .amt { font-stretch: 75%; }
-h1 { font-size: clamp(46px, 7vw, 92px); font-weight: 600; line-height: 1; letter-spacing: -0.012em; text-wrap: balance; }
-h2 { font-size: clamp(36px, 4.7vw, 58px); font-weight: 600; line-height: 1.06; letter-spacing: -0.008em; text-wrap: balance; }
-h3 { font-size: 24px; font-weight: 600; line-height: 1.18; }
-.lead { font-size: clamp(18px, 1.7vw, 21px); line-height: 1.5; color: var(--mute); max-width: 36em; text-wrap: pretty; }
+h1 { font-size: clamp(40px, 4.8vw, 66px); font-weight: 600; line-height: 1.04; letter-spacing: -0.035em; text-wrap: balance; }
+h2 { font-size: clamp(32px, 4vw, 50px); font-weight: 600; line-height: 1.07; letter-spacing: -0.03em; text-wrap: balance; }
+h3 { font-size: 20px; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
+.lead { font-size: clamp(17px, 1.5vw, 19px); line-height: 1.5; color: var(--mute); max-width: 36em; text-wrap: pretty; }
 .note { font-size: 13px; color: var(--mute); }
 .note a { text-decoration: underline; text-underline-offset: 0.2em; }
 
 /* buttons and links */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 24px;
-  border-radius: 3px; background: var(--ink); color: #fff; font-size: 16px; font-weight: 600; font-style: normal; white-space: nowrap;
+  border-radius: 3px; background: var(--ink); color: #fff; font-size: 16px; font-weight: 500; font-style: normal; white-space: nowrap;
   transition: background-color 0.2s, transform 0.2s var(--ease);
 }
 .btn:hover { background: #0f1136; text-decoration: none; }
@@ -104,7 +102,7 @@ body::before { content: ''; display: block; height: 5px; background: var(--grad)
 .sec-top .lead { margin-top: 18px; }
 
 /* figures and tick lists */
-.amt { font-size: clamp(42px, 4.6vw, 56px); font-weight: 600; letter-spacing: -0.008em; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.amt { font-size: clamp(38px, 3.9vw, 48px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; font-variant-numeric: tabular-nums; }
 .amt small { font-size: 16px; font-weight: 400; letter-spacing: 0; color: var(--mute); }
 .ticks li { position: relative; padding: 7px 0 7px 28px; color: var(--mute); line-height: 1.45; }
 .ticks li::before { content: ''; position: absolute; left: 3px; top: 13px; width: 12px; height: 6px; border: solid var(--c, var(--accent)); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
@@ -113,7 +111,7 @@ body::before { content: ''; display: block; height: 5px; background: var(--grad)
 
 /* questions */
 .faq { display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px clamp(40px, 7vw, 96px); padding-top: 0; }
-.faq h2 { font-size: clamp(30px, 3.6vw, 44px); }
+.faq h2 { font-size: clamp(28px, 3.2vw, 40px); }
 details { border-top: 1px solid var(--line); }
 details:last-child { border-bottom: 1px solid var(--line); }
 summary { font-weight: 600; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 20px 0; font-size: 19px; font-weight: 500; letter-spacing: -0.015em; cursor: pointer; list-style: none; }
@@ -145,7 +143,7 @@ details p { padding: 0 48px 24px 0; color: var(--mute); }
 
 /* contact */
 .phead { padding-block: clamp(56px, 8vw, 104px) clamp(36px, 5vw, 56px); }
-.phead h1 { font-size: clamp(44px, 7vw, 88px); }
+.phead h1 { font-size: clamp(40px, 5vw, 66px); }
 .phead .lead { margin-top: 20px; }
 .ways { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
 .ways a { padding: 24px 24px 26px 0; color: var(--ink); }
@@ -153,7 +151,7 @@ details p { padding: 0 48px 24px 0; color: var(--mute); }
 .ways span { display: block; color: var(--mute); font-size: 15px; }
 .ways b { font-size: clamp(18px, 2vw, 23px); font-weight: 600; letter-spacing: -0.008em; overflow-wrap: anywhere; }
 .cbook { padding-block: clamp(64px, 8vw, 104px); }
-.cbook h2, .cform h2 { font-size: clamp(30px, 4vw, 48px); }
+.cbook h2, .cform h2 { font-size: clamp(28px, 3.3vw, 40px); }
 .cbook .lead { margin: 14px 0 32px; }
 .cal { min-height: 540px; display: grid; }
 .cal > * { grid-area: 1 / 1; }
@@ -177,7 +175,7 @@ form.msg { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; align-
 /* investors */
 .book .inv-cta { justify-content: center; margin-top: 8px; }
 .inv-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 36px; }
-.big { max-width: 22em; font-size: clamp(28px, 4.3vw, 52px); font-weight: 600; line-height: 1.14; letter-spacing: -0.008em; color: #86868b; text-wrap: pretty; }
+.big { max-width: 22em; font-size: clamp(26px, 3.7vw, 46px); font-weight: 600; line-height: 1.16; letter-spacing: -0.028em; color: #86868b; text-wrap: pretty; }
 .big b { font-weight: 600; color: var(--ink); }
 .big + .big { margin-top: 0.8em; }
 .src { margin-top: 28px; font-size: 14px; color: var(--mute); }
@@ -189,7 +187,7 @@ form.msg { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; align-
 .proof h3 + p { margin-top: 8px; color: var(--mute); font-size: 16px; }
 .proof .amt { white-space: nowrap; }
 .two { display: grid; grid-template-columns: 1fr 1.6fr; gap: 28px clamp(40px, 7vw, 96px); }
-.two h2 { font-size: clamp(30px, 4vw, 48px); }
+.two h2 { font-size: clamp(28px, 3.3vw, 40px); }
 .two + .two { margin-top: clamp(56px, 8vw, 104px); }
 .two p + p { margin-top: 16px; }
 .two .lead { color: var(--ink); }
@@ -201,7 +199,7 @@ form.msg { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; align-
 .founder figure { border-radius: var(--r-l); overflow: hidden; background: linear-gradient(150deg, #dff3ff, #e6e4ff 55%, #f6e6ff); }
 .founder img { width: 100%; mix-blend-mode: multiply; }
 .founder + .book { padding-top: clamp(88px, 11vw, 152px); }
-.founder h2 { font-size: clamp(30px, 4vw, 48px); }
+.founder h2 { font-size: clamp(28px, 3.3vw, 40px); }
 .founder p { margin-top: 16px; max-width: 36em; color: var(--mute); }
 .founder .who { color: var(--ink); font-weight: 500; }
 .legal-note { padding-bottom: 56px; font-size: 13px; color: var(--mute); }
