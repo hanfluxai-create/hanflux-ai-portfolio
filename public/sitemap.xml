@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hanflux.ai/</loc></url>
+  <url><loc>https://hanflux.ai/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://hanflux.ai/revenue</loc></url>
+  <url><loc>https://hanflux.ai/revenue/new-year</loc></url>
+  <url><loc>https://hanflux.ai/revenue/sample</loc></url>
   <url><loc>https://hanflux.ai/voice</loc></url>
+  <url><loc>https://hanflux.ai/lead-reactivation</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://hanflux.ai/ai-agents</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://hanflux.ai/factory/</loc></url>
+  <url><loc>https://hanflux.ai/experience</loc></url>
   <url><loc>https://hanflux.ai/contact</loc></url>
   <url><loc>https://hanflux.ai/investors</loc></url>
-  <url><loc>https://hanflux.ai/experience</loc></url>
   <url><loc>https://hanflux.ai/privacy</loc></url>
   <url><loc>https://hanflux.ai/terms</loc></url>
   <url><loc>https://hanflux.ai/acceptable-use</loc></url>

@@ -4,20 +4,72 @@
     {
       "name": "hydra",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 5173
     },
     {
       "name": "hydra-5273",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--", "--port", "5273", "--strictPort"],
+      "runtimeArgs": [
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5273",
+        "--strictPort"
+      ],
       "port": 5273
+    },
+    {
+      "name": "hydra-dist",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--yes",
+        "serve@14.2.4",
+        "dist",
+        "-l",
+        "4620"
+      ],
+      "port": 4620
     },
     {
       "name": "hanflux-reel",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "4501", "--directory", "/Users/chitrakshmayank/Downloads/oraya-growth-engine/reels-batch-01"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4501",
+        "--directory",
+        "/Users/chitrakshmayank/Downloads/oraya-growth-engine/reels-batch-01"
+      ],
       "port": 4501
+    },
+    {
+      "name": "hanflux-legal",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4610",
+        "--directory",
+        "/Users/chitrakshmayank/Downloads/hanflux-legal/public"
+      ],
+      "port": 4610
+    },
+    {
+      "name": "spire-legal",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "vite",
+        "--port",
+        "5373",
+        "--strictPort",
+        "/Users/chitrakshmayank/Downloads/hydra-spire-legal"
+      ],
+      "port": 5373
     }
   ]
 }

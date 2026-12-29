@@ -31,8 +31,8 @@
     <p class="lede">How Hanflux AI collects, uses, shares and protects personal data across hanflux.ai, Hanflux Legal and the AI systems we build for clients.</p>
     <dl class="meta">
       <div><dt>Effective</dt><dd><time datetime="2026-10-17">17 October 2026</time></dd></div>
-      <div><dt>Last updated</dt><dd><time datetime="2026-10-17">17 October 2026</time></dd></div>
-      <div><dt>Version</dt><dd>1.0</dd></div>
+      <div><dt>Last updated</dt><dd><time datetime="2026-12-23">23 December 2026</time></dd></div>
+      <div><dt>Version</dt><dd>1.1</dd></div>
     </dl>
   </div>
 </section>
@@ -94,14 +94,16 @@
   <li><strong>Booking details</strong> when you schedule a call through our Cal.com booking page: your name, email address, chosen time, time zone and any notes you add.</li>
   <li><strong>Intake and enquiry details</strong> you submit through our forms, including forms hosted on Google Forms, such as your organization, the work you want to automate and how to reach you.</li>
   <li><strong>Communications</strong>, including emails, messages, meeting notes and anything you share with us during discovery or delivery.</li>
+  <li><strong>Free check details.</strong> When you use the free AI search check at hanflux.ai/revenue, we keep the business name, town or website you type, the country you are in, and the results. If you ask for the full report, we also keep the email address you give us so we can send it. If you press "Stop these emails", we keep that address on a list so we do not write to it again.</li>
   <li><strong>Commercial details</strong>, such as billing contacts, billing address, GST or other tax identifiers and payment history. Card and bank payments are handled by payment providers, and we do not store full card numbers.</li>
 </ul>
 <h3>Data collected automatically</h3>
 <ul>
   <li><strong>Technical data.</strong> When you load the Site, our hosting provider records your IP address, browser and device type, the pages you request, the referring page and the time of each request. This is used to deliver the Site, keep it secure and fix errors.</li>
-  <li><strong>The Site's navigator.</strong> Text you type into the on-site navigator is processed in your browser to take you to the right section. If we turn on AI-assisted navigation, that text is also sent to an AI model provider to interpret it, and we do not keep it. Please do not type personal or confidential information into it.</li>
+  <li><strong>Limits and visitor counts on the free check.</strong> The free check sets one random cookie for 30 days. We make scrambled codes from that cookie, from your IP address and from the email address you ask us to write to, and use them to limit misuse and to count each visitor once a day. We delete the codes after about a week. Cloudflare Turnstile checks that a person, not a bot, is asking.</li>
+  <li><strong>The Experience Center's navigator.</strong> Text you type into the navigator in the Experience Center is processed in your browser to take you to the right section. If we turn on AI-assisted navigation, that text is also sent to an AI model provider to interpret it, and we do not keep it. Please do not type personal or confidential information into it.</li>
 </ul>
-<p>The Site does not use advertising, analytics or social media tracking cookies. Our <a href="/cookies">Cookie Policy</a> has the details.</p>
+<p>The Site does not use advertising, social media or third-party analytics cookies. Our <a href="/cookies">Cookie Policy</a> has the details.</p>
 <h3>Data from other sources</h3>
 <ul>
   <li><strong>Connected accounts.</strong> When you authorize access to a Google account or another service, we receive the data covered by the permissions you grant. Section 6 covers Google user data.</li>
@@ -119,6 +121,7 @@
   <thead><tr><th scope="col">Purpose</th><th scope="col">Examples</th><th scope="col">Legal basis (EEA and UK)</th></tr></thead>
   <tbody>
     <tr><td>Respond to enquiries and bookings</td><td>Replying to emails, scheduling and holding calls</td><td>Steps taken at your request before a contract; our legitimate interest in answering business enquiries</td></tr>
+    <tr><td>Run the free check</td><td>Asking AI apps and Google about the business you typed, reading its public website, emailing the report you asked for, limiting misuse</td><td>Steps taken at your request; our legitimate interest in keeping a free service available</td></tr>
     <tr><td>Deliver our services</td><td>Scoping, building, testing, hosting, monitoring and supporting systems</td><td>Performance of a contract</td></tr>
     <tr><td>Run Google-connected workflows</td><td>Filing incoming emails into Google Drive, creating calendar events</td><td>Performance of a contract; your consent given on Google's consent screen</td></tr>
     <tr><td>Billing and record keeping</td><td>Invoices, tax filings, accounting records</td><td>Performance of a contract; legal obligation</td></tr>
@@ -198,10 +201,14 @@
   <thead><tr><th scope="col">Provider</th><th scope="col">What they do for us</th><th scope="col">Data involved</th></tr></thead>
   <tbody>
     <tr><td>Vercel Inc.</td><td>Hosts and delivers the Site</td><td>Technical data and server logs</td></tr>
+    <tr><td>DataForSEO</td><td>Collects AI answers and Google results for the free check</td><td>Questions about the business's trade and town, and the business name</td></tr>
+    <tr><td>Supabase, Inc.</td><td>Database for the free check</td><td>Business details, results, email address if you ask for a report, scrambled visitor codes</td></tr>
+    <tr><td>Resend</td><td>Sends the report by email</td><td>Email address and the report</td></tr>
+    <tr><td>Cloudflare, Inc.</td><td>Bot protection (Turnstile) on the free check</td><td>IP address and browser details</td></tr>
     <tr><td>Cal.com, Inc.</td><td>Call scheduling</td><td>Booking details</td></tr>
     <tr><td>Google LLC</td><td>Email, calendar, documents and intake forms</td><td>Contact details, communications, form responses</td></tr>
     <tr><td>n8n GmbH</td><td>Workflow automation platform for the automations we build</td><td>Data that flows through a workflow; encrypted account credentials</td></tr>
-    <tr><td>Anthropic PBC, and other AI model providers a client selects</td><td>AI model processing</td><td>Prompts and content the AI system processes</td></tr>
+    <tr><td>Anthropic PBC, and other AI model providers a client selects</td><td>AI model processing, including for the free check</td><td>Prompts and content the AI system processes</td></tr>
     <tr><td>Voice, telephony and speech providers, chosen per project</td><td>Placing, answering and transcribing voice agent calls</td><td>Call audio, transcripts, phone numbers</td></tr>
     <tr><td>Indian Type Foundry (Fontshare)</td><td>Serves the typefaces used on the Site</td><td>IP address and browser details in font requests</td></tr>
     <tr><td>Payment and accounting providers</td><td>Invoicing and receiving payments</td><td>Billing details</td></tr>
@@ -231,6 +238,9 @@
   <thead><tr><th scope="col">Data</th><th scope="col">How long we keep it</th></tr></thead>
   <tbody>
     <tr><td>Enquiries and bookings that do not lead to an engagement</td><td>Up to 24 months after our last contact</td></tr>
+    <tr><td>Free checks with no report requested</td><td>180 days</td></tr>
+    <tr><td>Full reports and the email address they were sent to</td><td>Until you ask us to delete them</td></tr>
+    <tr><td>Scrambled visitor codes from the free check</td><td>About a week</td></tr>
     <tr><td>Client contracts, project records and correspondence</td><td>For the engagement and 3 years after it ends</td></tr>
     <tr><td>Invoices, tax and accounting records</td><td>8 years, or longer if the law requires</td></tr>
     <tr><td>Data processed on behalf of a client</td><td>As the client instructs. Deleted or returned within 30 days after the engagement ends</td></tr>

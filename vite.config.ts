@@ -4,8 +4,16 @@ import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 
 const root = import.meta.dirname
-const PAGES = ['index', 'contact', 'investors', 'experience']
+const PAGES = ['index', 'ai-agents', 'lead-reactivation', 'contact', 'investors', 'experience']
 const STATIC = ['privacy', 'terms', 'acceptable-use', 'cookies', 'policies']
+
+/** The questions on the page, repeated as structured data so the two can't drift apart. */
+const faqData = (html: string) => {
+  const mainEntity = [...html.matchAll(/<summary>(.*?)<\/summary><p>(.*?)<\/p>/g)].map(([, name, text]) => ({
+    '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text },
+  }))
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity })}</script>`
+}
 
 /** The main site is plain HTML. `<!-- @header -->` style markers pull in site/partials/*.html,
  *  and the dev server answers /contact the way Vercel's cleanUrls does. */
@@ -24,7 +32,7 @@ function mainSite(): Plugin {
       order: 'pre',
       handler: (html) =>
         html.replace(/<!-- @([a-z-]+) -->/g, (_m, name: string) =>
-          readFileSync(resolve(root, `site/partials/${name}.html`), 'utf8'),
+          name === 'faq-data' ? faqData(html) : readFileSync(resolve(root, `site/partials/${name}.html`), 'utf8'),
         ),
     },
   }

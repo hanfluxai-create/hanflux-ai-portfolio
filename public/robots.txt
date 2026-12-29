@@ -1,4 +1,7 @@
+# Search engines and AI assistants are welcome.
 User-agent: *
 Allow: /
+Disallow: /revenue/admin
+Disallow: /voice/dashboard
 
 Sitemap: https://hanflux.ai/sitemap.xml

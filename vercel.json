@@ -85,6 +85,26 @@
       "source": "/calls",
       "destination": "/voice",
       "permanent": false
+    },
+    {
+      "source": "/agents",
+      "destination": "/ai-agents",
+      "permanent": false
+    },
+    {
+      "source": "/custom-agents",
+      "destination": "/ai-agents",
+      "permanent": false
+    },
+    {
+      "source": "/reactivation",
+      "destination": "/lead-reactivation",
+      "permanent": false
+    },
+    {
+      "source": "/win-back",
+      "destination": "/lead-reactivation",
+      "permanent": false
     }
   ],
   "rewrites": [
