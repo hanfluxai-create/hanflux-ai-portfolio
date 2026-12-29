@@ -52,6 +52,11 @@
       "permanent": false
     },
     {
+      "source": "/favicon.svg",
+      "destination": "/img/icon.webp",
+      "permanent": true
+    },
+    {
       "source": "/experience-center",
       "destination": "/experience",
       "permanent": false
