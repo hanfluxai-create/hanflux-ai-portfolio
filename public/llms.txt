@@ -9,6 +9,12 @@
 - [Lead reactivation](https://hanflux.ai/lead-reactivation): Follow-up with past enquiries and customers who agreed to be contacted, by phone, text and email. Price and launch date are agreed on a free call.
 - [Custom AI agents](https://hanflux.ai/ai-agents): Agents built around one company's data, CRM and tools, with human approval for important steps. Hanflux monitors and maintains them. Quoted after a free call.
 
+## Guides
+
+- [AI receptionist cost](https://hanflux.ai/guides/ai-receptionist-cost): AI and live answering prices compared at 500 minutes a month
+- [Getting recommended by ChatGPT](https://hanflux.ai/guides/get-recommended-by-chatgpt): What to fix first and what to skip
+- [AI receptionist or answering service](https://hanflux.ai/guides/ai-receptionist-vs-answering-service): Which fits, with a test-call checklist
+
 ## Company
 
 - [Contact and booking](https://hanflux.ai/contact): WhatsApp +91 92346 60000, phone +91 92346 80000

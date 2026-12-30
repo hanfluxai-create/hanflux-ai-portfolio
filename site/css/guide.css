@@ -1,0 +1,35 @@
+/* Guides: one readable column. The price bars are drawn to scale from --v (dollars a month). */
+.phead .lead { max-width: 33em; }
+.guide { width: 100%; max-width: calc(720px + 2 * var(--gut)); margin-inline: auto; padding: 0 var(--gut) clamp(72px, 9vw, 128px); font-size: 18px; line-height: 1.6; }
+.guide h2 { margin: clamp(48px, 6vw, 72px) 0 16px; font-size: clamp(26px, 2.8vw, 34px); line-height: 1.15; }
+.guide > h2:first-child { margin-top: 24px; }
+.guide p + p { margin-top: 16px; }
+.guide p a, .guide .ticks a { text-decoration: underline; text-underline-offset: 0.2em; }
+.guide .ticks { margin-top: 14px; }
+.guide .ticks b { color: var(--ink); font-weight: 600; }
+.no li::before { width: 10px; height: 0; top: 19px; border-width: 0 0 2px; transform: none; }
+.bars { display: grid; gap: 22px; margin: 28px 0 24px; }
+.bars li { display: grid; grid-template-columns: 1fr auto; gap: 0 16px; }
+.bars b { font-weight: 600; }
+.bars em { font-style: normal; font-weight: 600; font-variant-numeric: tabular-nums; }
+.bars span { grid-column: 1 / -1; font-size: 15px; color: var(--mute); }
+.bars li::after { content: ''; grid-column: 1 / -1; width: calc(var(--v) / 3168 * 100%); height: 14px; margin-top: 8px; border-radius: 99px; background: #cfcfd8; }
+.bars .me::after { background: var(--c); }
+.guide .uses { margin-top: 24px; }
+.guide .uses h2 { margin: 0 0 8px; font-size: 24px; }
+.guide .uses .ticks { font-size: 17px; }
+.calls { margin: 20px 0; padding-left: 1.5em; list-style: decimal; }
+.calls li { padding: 7px 0 7px 6px; }
+.calls li::marker { color: var(--c); font-weight: 600; }
+.guide details p { font-size: 17px; }
+.end { margin-top: clamp(56px, 7vw, 88px); padding: clamp(32px, 5vw, 56px); border-radius: 36px; background: radial-gradient(90% 90% at 0 0, var(--a), #0000 62%), radial-gradient(80% 90% at 100% 100%, var(--b), #0000 64%), #f8f8fb; text-align: center; }
+.guide .end h2 { margin-top: 0; }
+.end .btn { margin-top: 24px; }
+.list { list-style: none; }
+.list li + li { border-top: 1px solid var(--line); }
+.list a { display: block; padding: 32px 0; color: var(--ink); }
+.list a:hover { text-decoration: none; }
+.list a:hover h2 { color: var(--c); }
+.guide.list h2 { margin: 0 0 8px; }
+.list p { color: var(--mute); }
+@media (max-width: 560px) { .guide { font-size: 17px; } .end .btn { width: 100%; } }

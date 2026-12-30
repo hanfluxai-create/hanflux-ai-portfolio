@@ -4,7 +4,8 @@ import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 
 const root = import.meta.dirname
-const PAGES = ['index', 'ai-agents', 'lead-reactivation', 'contact', 'investors', 'experience']
+const PAGES = ['index', 'ai-agents', 'lead-reactivation', 'contact', 'investors', 'experience',
+  'guides', 'guides/ai-receptionist-cost', 'guides/get-recommended-by-chatgpt', 'guides/ai-receptionist-vs-answering-service']
 const STATIC = ['privacy', 'terms', 'acceptable-use', 'cookies', 'policies']
 
 /** The questions on the page, repeated as structured data so the two can't drift apart. */
