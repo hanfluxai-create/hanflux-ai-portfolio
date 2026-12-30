@@ -17,43 +17,39 @@
     <!-- @header -->
     <main id="main">
       <section class="hero" aria-labelledby="hero-h">
-        <div class="wrap hero-in">
-          <div class="hero-txt">
-            <h1 id="hero-h">AI agents that bring in customers and do the busywork</h1>
-            <p class="lead">Hanflux helps your business get found on Google and ChatGPT, answers your calls, follows up old leads and runs custom agents inside your own tools. We build it and we keep it running.</p>
-            <form class="ask" action="/revenue" method="get">
-              <label class="sr" for="biz">Your business name and town</label>
-              <input id="biz" name="q" maxlength="120" autocomplete="organization" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Business name and town" required />
-              <input type="hidden" name="go" value="1" />
-              <input type="hidden" name="from" value="home" />
-              <button class="btn" type="submit">Check my business free</button>
-            </form>
-            <p class="hero-free">See if ChatGPT and Google's AI name you. No signup, about a minute.</p>
-          </div>
-          <ol class="flow" aria-label="Example: one evening call">
-            <li class="c-found"><b>Found you on ChatGPT</b><span>New customer, 9:02 PM</span></li>
-            <li class="c-voice"><b>Call answered</b><span>Your office is closed, 9:04 PM</span></li>
-            <li class="c-back"><b>Appointment booked</b><span>Thursday, 4:30</span></li>
-            <li class="c-agents"><b>Saved in your CRM</b><span>Follow-up set for Friday</span></li>
-          </ol>
+        <div class="bloom" aria-hidden="true">
+          <video data-bloom muted playsinline preload="auto" width="1120" height="806" poster="/img/lotus-bud.webp"><source src="/media/lotus-bloom.mp4" type="video/mp4" /></video>
+        </div>
+        <ol class="flow" aria-label="Example: one evening call">
+          <li class="c-found"><b>Found you on ChatGPT</b><span>New customer, 9:02 PM</span></li>
+          <li class="c-voice"><b>Call answered</b><span>Your office is closed, 9:04 PM</span></li>
+          <li class="c-back"><b>Appointment booked</b><span>Thursday, 4:30</span></li>
+          <li class="c-agents"><b>Saved in your CRM</b><span>Follow-up set for Friday</span></li>
+        </ol>
+        <div class="wrap hero-txt">
+          <h1 id="hero-h">AI agents that bring in customers and do the busywork</h1>
+          <p class="lead">Hanflux helps your business get found on Google and ChatGPT, answers your calls, follows up old leads and runs custom agents inside your own tools. We build it and we keep it running.</p>
+          <form class="ask" action="/revenue" method="get">
+            <label class="sr" for="biz">Your business name and town</label>
+            <input id="biz" name="q" maxlength="120" autocomplete="organization" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Business name and town" required />
+            <input type="hidden" name="go" value="1" />
+            <input type="hidden" name="from" value="home" />
+            <button class="btn glow" type="submit">Check my business free</button>
+          </form>
+          <p class="hero-free">See if ChatGPT and Google's AI name you. No signup, about a minute.</p>
         </div>
       </section>
 
       <section class="wrap what" aria-labelledby="what-h">
         <h2 id="what-h">What is Hanflux?</h2>
-        <p class="say">Hanflux builds and runs AI for businesses. We do four jobs: <a class="c-found" href="#found">get you found</a>, <a class="c-voice" href="#voice">answer your customers</a>, <a class="c-back" href="#back">win back old leads</a>, and <a class="c-agents" href="#agents">build custom agents</a> that work in your own data and tools.</p>
+        <p class="vow" data-read>Hanflux builds and runs AI for businesses. We do four jobs: <a class="c-found" href="#found">get you found</a>, <a class="c-voice" href="#voice">answer your customers</a>, <a class="c-back" href="#back">win back old leads</a>, and <a class="c-agents" href="#agents">build custom agents</a> that work in your own data and tools.</p>
       </section>
-      <div class="map">
-        <div class="map-in"><p>Customers reach you</p><ul><li>Google</li><li>ChatGPT</li><li>Phone</li><li>WhatsApp</li><li>Website chat</li></ul></div>
-        <!-- @lotus -->
-        <div class="map-out"><p>Work lands in your tools</p><ul><li>Your CRM</li><li>Calendar</li><li>Inbox</li><li>Spreadsheets</li><li>Reports</li></ul></div>
-      </div>
 
-      <section class="wrap svc c-found" id="found" aria-labelledby="found-h">
-        <div class="svc-txt">
+      <section class="scene found c-found" id="found" aria-labelledby="found-h">
+        <div class="scene-txt">
           <h2 id="found-h">Get found on Google and in AI answers</h2>
           <p class="lead">People now ask ChatGPT who to call, and it gives them a few names. We rebuild your website and fix your listings so customers, Google and AI can all read them.</p>
-          <dl class="four">
+          <dl class="facts-pick" data-facts>
             <div><dt>What you get</dt><dd>A rebuilt website of up to 10 pages, a complete Google profile, and matching details on the directories AI quotes.</dd></div>
             <div><dt>How you'll know it works</dt><dd>We ask AI 60 customer questions on day 1 and the same 60 after 30 days. You see both.</dd></div>
             <div><dt>How long it takes</dt><dd>The free check takes about a minute. The re-check comes after 30 days.</dd></div>
@@ -61,27 +57,27 @@
           </dl>
           <p class="svc-cta"><a class="btn" href="/revenue?from=home">Check my business free</a><a class="more" href="/revenue/new-year">See the $444 rebuild</a></p>
         </div>
-        <figure class="shot answer">
-          <p class="bub me">I need a leaking pipe fixed in Springfield. Who should I call?</p>
-          <div class="bub"><p>Here are the plumbers I'd call first:</p><ol><li>Maple Street Plumbing</li><li>Two Rivers Plumbing</li><li>Corner Pipe and Drain</li></ol></div>
-          <p class="missed">Bright Pipe Plumbing wasn't named</p>
+        <figure class="ask-ai" data-seen>
+          <div class="win">
+            <p class="win-top"><b>ChatGPT</b><span>Tonight, 9:02 PM</span></p>
+            <div class="win-in">
+              <p class="bub me">I need a leaking pipe fixed in Springfield. Who should I call?</p>
+              <p class="says">Here are the plumbers I'd call first:</p>
+              <ol class="names"><li>Maple Street Plumbing</li><li>Two Rivers Plumbing</li><li>Corner Pipe and Drain</li></ol>
+              <p class="missed">Bright Pipe Plumbing <span>wasn't named</span></p>
+            </div>
+          </div>
           <figcaption>An example. All of these businesses are made up.</figcaption>
         </figure>
       </section>
 
-      <section class="wrap svc flip c-voice" id="voice" aria-labelledby="voice-h">
-        <div class="svc-txt">
+      <section class="scene night c-voice" id="voice" aria-labelledby="voice-h">
+        <p class="clock" aria-hidden="true">9:04</p>
+        <div class="scene-txt">
           <h2 id="voice-h">Answer every call and chat, day or night</h2>
           <p class="lead">An AI receptionist reads your website, answers in your words, and books into your live calendar. It works on the phone, on your website and on WhatsApp.</p>
-          <dl class="four">
-            <div><dt>What you get</dt><dd>A receptionist trained on your business, live booking, and a dashboard with summaries, transcripts and a call-back list.</dd></div>
-            <div><dt>How you'll know it works</dt><dd>Talk to it before you pay. After that, every call has a transcript you can read.</dd></div>
-            <div><dt>How long it takes</dt><dd>The demo is ready in about 15 seconds. We aim to have yours live in 72 hours.</dd></div>
-            <div><dt>What we need from you</dt><dd>Your website address and access to your calendar. You keep your number.</dd></div>
-          </dl>
-          <p class="svc-cta"><a class="btn" href="/voice">Hear it answer for my business</a><a class="more" href="/voice?mode=chat">Try the chat version</a></p>
         </div>
-        <div class="shot call" data-callbox>
+        <div class="call" data-callbox>
           <div class="orb-css" data-orb-call aria-hidden="true"></div>
           <div class="stage">
             <p class="stage-copy" data-call-copy>9:04 PM. The dentist is closed, and someone has chipped a tooth.</p>
@@ -90,71 +86,95 @@
           <button type="button" class="play" data-call><span class="play-i" aria-hidden="true"></span><span data-call-label>Hear a sample call</span></button>
           <p class="cap">A scripted sample. Both voices are AI.</p>
         </div>
+        <div class="night-foot">
+          <dl class="facts-pick" data-facts>
+            <div><dt>What you get</dt><dd>A receptionist trained on your business, live booking, and a dashboard with summaries, transcripts and a call-back list.</dd></div>
+            <div><dt>How you'll know it works</dt><dd>Talk to it before you pay. After that, every call has a transcript you can read.</dd></div>
+            <div><dt>How long it takes</dt><dd>The demo is ready in about 15 seconds. We aim to have yours live in 72 hours.</dd></div>
+            <div><dt>What we need from you</dt><dd>Your website address and access to your calendar. You keep your number.</dd></div>
+          </dl>
+          <p class="svc-cta"><a class="btn btn-w" href="/voice">Hear it answer for my business</a><a class="more" href="/voice?mode=chat">Try the chat version</a></p>
+        </div>
       </section>
 
-      <section class="wrap svc wide c-back" id="back" aria-labelledby="back-h">
-        <div class="svc-txt">
+      <section class="scene back c-back" id="back" aria-labelledby="back-h">
+        <div class="scene-top">
           <h2 id="back-h">Win back the leads you already paid for</h2>
           <p class="lead">Old quotes, missed enquiries and past customers sit in your CRM while you pay for new ones. We follow up with each person by phone, text and email, answer their replies, and book the ones who are ready.</p>
         </div>
-        <div class="shot">
-          <ol class="touch">
+        <div class="week" data-week>
+          <ol class="days">
             <li><b>Day 1</b><h3>A personal message</h3><p>It mentions what they asked about and offers something useful, on the channel they agreed to.</p></li>
             <li><b>Day 2</b><h3>A call</h3><p>For people who agreed to calls. If nobody picks up, it leaves a short voicemail.</p></li>
             <li><b>Day 4</b><h3>A second channel</h3><p>An email if the first was a text, or the other way round.</p></li>
             <li><b>Day 7</b><h3>A last, friendly note</h3><p>Then we stop. Quiet leads can hear from you again in three months.</p></li>
           </ol>
-          <p class="cap">A typical sequence. It stops the moment someone replies, books or says no.</p>
+          <figure class="phone">
+            <div class="phone-in">
+              <p class="phone-top"><i aria-hidden="true">D</i><b>Dana</b><span>Asked for a price in March</span></p>
+              <div class="thread" data-thread>
+                <p class="bub me">Hi Dana, it's Oakline Garage Doors. You asked us about a quieter opener in March. We have two free visits this week if you'd still like a price. Want one? Reply STOP to opt out.</p>
+                <p class="vm"><i aria-hidden="true"></i><span><b>Voicemail, 14 seconds</b>"Hi Dana, I'm the AI assistant at Oakline, calling about your garage door opener."</span></p>
+                <p class="mail"><b>Email: your opener quote</b>Here are the two quiet models we talked about, with prices for each.</p>
+                <p class="bub me">Last note from us, Dana. If now isn't the time, that's fine. Reply whenever you're ready.</p>
+                <div class="won"><p class="bub">Sorry, busy week! Is Thursday open?</p><p class="done">Booked for Thursday, 10:30</p></div>
+              </div>
+            </div>
+            <figcaption>An example of a typical sequence. Dana and Oakline are made up. It stops the moment someone replies, books or says no.</figcaption>
+          </figure>
         </div>
-        <dl class="four">
+        <div class="scene-foot">
+          <dl class="facts-pick" data-facts>
             <div><dt>What you get</dt><dd>Your list cleaned and sorted, the messages written, replies answered, and bookings in your calendar.</dd></div>
             <div><dt>How you'll know it works</dt><dd>You see who was contacted, who replied, who booked and who asked us to stop.</dd></div>
             <div><dt>How long it takes</dt><dd>We agree your launch date on the first call. The first sequence then runs for seven days.</dd></div>
             <div><dt>What we need from you</dt><dd>Your list, a good reason to come back, and proof that people agreed to hear from you.</dd></div>
           </dl>
-        <p class="svc-cta"><a class="btn" href="/lead-reactivation">See how reactivation works</a><a class="more" href="/contact?topic=reactivation#message">Tell us about your list</a></p>
+          <p class="svc-cta"><a class="btn" href="/lead-reactivation">See how reactivation works</a><a class="more" href="/contact?topic=reactivation#message">Tell us about your list</a></p>
+        </div>
       </section>
 
-      <section class="wrap svc wide c-agents" id="agents" aria-labelledby="agents-h">
-        <div class="svc-txt">
+      <section class="scene agents c-agents" id="agents" aria-labelledby="agents-h">
+        <div class="scene-top">
           <h2 id="agents-h">Custom AI agents that work in your own tools</h2>
           <p class="lead">If a job follows steps and lives on a screen, an agent can probably do it. We build yours around your data, your CRM and your rules, then we run it.</p>
         </div>
-        <div class="shot">
+        <div class="desk">
+          <div class="ends ends-in"><p>Customers reach you</p><ul><li>Google</li><li>ChatGPT</li><li>Phone</li><li>WhatsApp</li><li>Website chat</li></ul></div>
+          <svg class="wires" viewBox="0 0 160 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C90 40 70 200 160 200"/><path class="run" pathLength="100" style="--d:0.0s" d="M0 40C90 40 70 200 160 200"/><path d="M0 120C90 120 70 200 160 200"/><path class="run" pathLength="100" style="--d:0.7s" d="M0 120C90 120 70 200 160 200"/><path d="M0 200.1C90 200.1 70 200 160 200"/><path class="run" pathLength="100" style="--d:1.4s" d="M0 200.1C90 200.1 70 200 160 200"/><path d="M0 280C90 280 70 200 160 200"/><path class="run" pathLength="100" style="--d:2.1s" d="M0 280C90 280 70 200 160 200"/><path d="M0 360C90 360 70 200 160 200"/><path class="run" pathLength="100" style="--d:2.8s" d="M0 360C90 360 70 200 160 200"/></svg>
           <div class="jobs" data-jobs>
             <div class="job-tabs" role="tablist" aria-label="Example agents"><button type="button" role="tab" id="jt0" aria-controls="jp0" aria-selected="true">New lead</button><button type="button" role="tab" id="jt1" aria-controls="jp1" aria-selected="false" tabindex="-1">Unpaid invoice</button><button type="button" role="tab" id="jt2" aria-controls="jp2" aria-selected="false" tabindex="-1">Support inbox</button><button type="button" role="tab" id="jt3" aria-controls="jp3" aria-selected="false" tabindex="-1">Weekly report</button></div>
             <div class="job" role="tabpanel" id="jp0" aria-labelledby="jt0"><p class="job-when">A new enquiry arrives</p><ol><li>Reads the web form, email or message</li><li>Checks your CRM for an existing contact</li><li>Adds the details that are missing</li><li>Writes a reply using your prices and your tone</li></ol><p class="job-end">You approve the reply, and the deal is in your CRM with a follow-up date.</p></div><div class="job" role="tabpanel" id="jp1" aria-labelledby="jt1"><p class="job-when">An invoice passes its due date</p><ol><li>Finds the invoice in your accounts</li><li>Checks whether the customer has replied or paid</li><li>Drafts a polite reminder with the payment link</li><li>Notes the reminder on the customer's record</li></ol><p class="job-end">You see one list each morning: paid, promised and needs a call.</p></div><div class="job" role="tabpanel" id="jp2" aria-labelledby="jt2"><p class="job-when">A customer asks for help</p><ol><li>Reads the message and their order history</li><li>Finds the answer in your own help pages</li><li>Replies to the simple ones</li><li>Passes refunds and complaints to a person</li></ol><p class="job-end">Your team opens an inbox that's already sorted.</p></div><div class="job" role="tabpanel" id="jp3" aria-labelledby="jt3"><p class="job-when">It's Monday at 7 AM</p><ol><li>Pulls last week's numbers from your tools</li><li>Compares them with the week before</li><li>Flags anything that looks wrong</li><li>Writes one page in plain words</li></ol><p class="job-end">The report is in your inbox before the meeting.</p></div>
           </div>
+          <svg class="wires" viewBox="0 0 160 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200C90 200 70 40 160 40"/><path class="run" pathLength="100" style="--d:1.2s" d="M0 200C90 200 70 40 160 40"/><path d="M0 200C90 200 70 120 160 120"/><path class="run" pathLength="100" style="--d:1.9s" d="M0 200C90 200 70 120 160 120"/><path d="M0 200C90 200 70 200.1 160 200.1"/><path class="run" pathLength="100" style="--d:2.6s" d="M0 200C90 200 70 200.1 160 200.1"/><path d="M0 200C90 200 70 280 160 280"/><path class="run" pathLength="100" style="--d:3.3s" d="M0 200C90 200 70 280 160 280"/><path d="M0 200C90 200 70 360 160 360"/><path class="run" pathLength="100" style="--d:4.0s" d="M0 200C90 200 70 360 160 360"/></svg>
+          <div class="ends ends-out"><p>Work lands in your tools</p><ul><li>Your CRM</li><li>Calendar</li><li>Inbox</li><li>Spreadsheets</li><li>Reports</li></ul></div>
         </div>
-        <dl class="four">
+        <div class="scene-foot">
+          <dl class="facts-pick" data-facts>
             <div><dt>What you get</dt><dd>An agent built for one job, connected to your tools, with a person approving anything important.</dd></div>
             <div><dt>How you'll know it works</dt><dd>We test it on your real past work before it goes live. You see a log of everything it does.</dd></div>
             <div><dt>How long it takes</dt><dd>It depends on the job. You get a date and a fixed quote after the first call.</dd></div>
             <div><dt>What we need from you</dt><dd>Someone who knows the job well, and access to the tools it uses.</dd></div>
           </dl>
-        <p class="svc-cta"><a class="btn" href="/ai-agents">See what an agent can do</a><a class="more" href="/contact?topic=custom#message">Describe a job to us</a></p>
+          <p class="svc-cta"><a class="btn" href="/ai-agents">See what an agent can do</a><a class="more" href="/contact?topic=custom#message">Describe a job to us</a></p>
+        </div>
       </section>
 
       <section class="wrap sec" id="pricing" aria-labelledby="price-h">
-        <div class="sec-top">
+        <div class="sec-top mid-top">
           <h2 id="price-h">Which one do you need, and what does it cost?</h2>
           <p class="lead">Start with the problem that costs you the most. You don't need all four.</p>
         </div>
-        <div class="tbl">
-          <table>
-            <thead><tr><th scope="col">If this sounds like you</th><th scope="col">Start with</th><th scope="col">Price</th><th scope="col">Try it first</th></tr></thead>
-            <tbody>
-              <tr class="c-found"><td>"New customers can't find us."</td><th scope="row">Get found</th><td><b>$444 once</b> to rebuild your site, or $594 for your first one. From 1 February 2027: $999 and $1,149. Hosting is $50 a month, only if we host it.</td><td><a href="/revenue?from=home">Free check</a></td></tr>
-              <tr class="c-voice"><td>"We miss calls when we're busy or closed."</td><th scope="row">AI receptionist</th><td><b>$300, $498 or $1,000 a month</b> plus talk time at $0.15 to $0.25 a minute. Any setup fee is agreed before we start.</td><td><a href="/voice">Free demo</a></td></tr>
-              <tr class="c-back"><td>"We have a list of old leads nobody calls."</td><th scope="row">Lead reactivation</th><td><b>Quoted after a free call</b>, based on the size of your list.</td><td><a href="/lead-reactivation">How it works</a></td></tr>
-              <tr class="c-agents"><td>"My team spends hours copying and chasing."</td><th scope="row">Custom AI agent</th><td><b>Fixed quote after a free call</b>, based on the job.</td><td><a href="/ai-agents">See examples</a></td></tr>
-            </tbody>
-          </table>
-        </div>
+        <ul class="plans">
+          <li class="c-found"><p class="bub">"New customers can't find us."</p><h3>Get found</h3><p class="amt">$444 <small>once, to rebuild your site</small></p><p class="fine">$594 if it's your first website. From 1 February 2027: $999 and $1,149. Hosting is $50 a month, only if we host it.</p><a class="more" href="/revenue?from=home">Free check</a></li>
+          <li class="c-voice"><p class="bub">"We miss calls when we're busy or closed."</p><h3>AI receptionist</h3><p class="amt">$300 <small>a month to start</small></p><p class="fine">Larger plans are $498 and $1,000 a month. Talk time is $0.15 to $0.25 a minute. Any setup fee is agreed before we start.</p><a class="more" href="/voice">Free demo</a></li>
+          <li class="c-back"><p class="bub">"We have a list of old leads nobody calls."</p><h3>Lead reactivation</h3><p class="amt">Your quote <small>after a free call</small></p><p class="fine">The price is based on the size of your list.</p><a class="more" href="/lead-reactivation">How it works</a></li>
+          <li class="c-agents"><p class="bub">"My team spends hours copying and chasing."</p><h3>Custom AI agent</h3><p class="amt">Fixed quote <small>after a free call</small></p><p class="fine">The price is based on the job.</p><a class="more" href="/ai-agents">See examples</a></li>
+        </ul>
       </section>
 
       <section class="wrap sec steps-sec" id="how" aria-labelledby="how-h">
-        <div class="sec-top"><h2 id="how-h">How working with us goes</h2></div>
+        <div class="sec-top mid-top"><h2 id="how-h">How working with us goes</h2></div>
         <ol class="steps">
           <li><h3>Try it free</h3><p>Run the check or talk to the demo, using your own business.</p></li>
           <li><h3>Talk for 15 minutes</h3><p>You speak to the founder and leave with a price and a plan.</p></li>
@@ -171,7 +191,7 @@
         </div>
       </section>
 
-      <section class="wrap" aria-labelledby="xp-h">
+      <section class="portal" aria-labelledby="xp-h">
         <a class="xp" href="/experience">
           <img src="/img/experience.webp" alt="" width="1200" height="960" loading="lazy" />
           <span class="xp-txt">
@@ -200,10 +220,11 @@
       </section>
 
       <section class="wrap book" id="book" aria-labelledby="book-h">
+        <img class="book-lotus" src="/img/lotus-bloom.webp" width="1120" height="806" alt="" loading="lazy" />
         <h2 id="book-h">Fifteen minutes with the founder</h2>
         <p class="lead">Bring the job that eats your week. You'll leave knowing what it would take and what it would cost.</p>
         <div class="slots" data-slots></div>
-        <p><a class="btn" href="https://cal.com/chitraksh-mayank-lhab1f/15min" target="_blank" rel="noopener" data-book>See all times</a></p>
+        <p><a class="btn glow" href="https://cal.com/chitraksh-mayank-lhab1f/15min" target="_blank" rel="noopener" data-book>See all times</a></p>
       </section>
     </main>
     <!-- @footer -->

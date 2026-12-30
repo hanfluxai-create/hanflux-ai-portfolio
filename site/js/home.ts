@@ -81,3 +81,78 @@ btn.addEventListener('click', async () => {
   label.textContent = 'End the call'
   frame()
 })
+
+/* ---- the lotus opens once ---- */
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
+const bloom = $<HTMLVideoElement>('[data-bloom]')
+// The poster is the closed bud. No motion wanted, or refused (low power mode): show it open instead.
+const openNow = () => { bloom.poster = '/img/lotus-bloom.webp'; bloom.load() }
+if (calm) openNow()
+else bloom.play().catch(openNow)
+
+/* ---- the answer reads itself in ---- */
+const vow = $('[data-read]')
+if (!calm) {
+  const words: HTMLElement[] = []
+  const wrap = (node: Node) => {
+    if (node.nodeType !== Node.TEXT_NODE) return [...node.childNodes].forEach(wrap)
+    const parts = node.textContent!.split(/(\s+)/).filter(Boolean).map((w) => {
+      if (!w.trim()) return w
+      const s = Object.assign(document.createElement('span'), { textContent: w })
+      words.push(s)
+      return s
+    })
+    ;(node as Text).replaceWith(...parts)
+  }
+  wrap(vow)
+  const read = () => {
+    const { top, height } = vow.getBoundingClientRect()
+    const at = (innerHeight * 0.86 - top) / (height + innerHeight * 0.28)
+    words.forEach((w, i) => w.classList.toggle('lit', i / words.length < at))
+  }
+  addEventListener('scroll', read, { passive: true })
+  addEventListener('resize', read)
+  read()
+}
+
+/* ---- the four facts, one at a time ---- */
+document.querySelectorAll('[data-facts]').forEach((dl, n) => {
+  const rows = [...dl.children].map((row, i) => {
+    const dt = row.querySelector('dt')!
+    const dd = row.querySelector('dd')!
+    dd.id = `fact-${n}-${i}`
+    const b = Object.assign(document.createElement('button'), { type: 'button', textContent: dt.textContent })
+    b.setAttribute('aria-controls', dd.id)
+    dt.replaceChildren(b)
+    b.addEventListener('click', () => show(i))
+    return { b, dd }
+  })
+  const show = (k: number) => rows.forEach(({ b, dd }, i) => { b.setAttribute('aria-expanded', String(i === k)); dd.classList.toggle('on', i === k) })
+  show(0)
+})
+
+/* ---- things that play when you reach them ---- */
+const onSeen = (el: Element, run: () => void, threshold = 0.4) =>
+  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { o.disconnect(); run() } }, { threshold }).observe(el)
+document.querySelectorAll('[data-seen]').forEach((el) => onSeen(el, () => el.classList.add('seen')))
+
+/* ---- seven days with Dana ---- */
+const days = [...document.querySelectorAll<HTMLElement>('[data-week] .days li')]
+const thread = [...$('[data-thread]').children]
+let next = 0
+const day = (k: number) => {
+  days.forEach((d, i) => { d.classList.toggle('on', i === k); d.querySelector('button')!.setAttribute('aria-pressed', String(i === k)) })
+  // Dana's reply belongs to the last day
+  thread.forEach((m, i) => { const wait = Math.min(i, days.length - 1) > k; m.classList.toggle('wait', wait); m.setAttribute('aria-hidden', String(wait)) })
+}
+days.forEach((d, i) => {
+  const b = Object.assign(document.createElement('button'), { type: 'button' })
+  b.setAttribute('aria-label', `Show ${d.querySelector('b')!.textContent}: ${d.querySelector('h3')!.textContent}`)
+  b.addEventListener('click', () => { clearInterval(next); day(i) })
+  d.append(b)
+})
+day(calm ? days.length - 1 : 0)
+if (!calm) onSeen($('.phone-in'), () => {
+  let k = 0
+  next = window.setInterval(() => { day(++k); if (k === days.length - 1) clearInterval(next) }, 1900)
+})
